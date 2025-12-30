@@ -10,7 +10,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <div className="flex justify-between">
+        <div className="flex justify-between bg-red-300 sm:bg-blue-300 md:bg-green-300 lg:bg-pink-400 xl:bg-yellow-200 2xl:bg-slate-400">
           <div className="">
             <LeftBar />
           </div>
